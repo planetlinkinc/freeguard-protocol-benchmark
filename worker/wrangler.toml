@@ -1,0 +1,10 @@
+name = "freeguard-speed-test"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = false
+
+[env.production]
+name = "freeguard-speed-test"
+routes = [
+  { pattern = "speed.freeguardvpn.com", custom_domain = true }
+]

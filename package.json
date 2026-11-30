@@ -1,0 +1,47 @@
+{
+  "name": "freeguard-protocol-benchmark",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Cloudflare Edge Worker for reproducible AnyTLS, Hysteria2, Trojan, and HTTPS protocol latency/throughput verification.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PlanetLink Inc. <support@planetlinkinc.com>",
+  "homepage": "https://freeguardvpn.com/guides/protocol-benchmark/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/planetlinkinc/freeguard-protocol-benchmark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/planetlinkinc/freeguard-protocol-benchmark/issues"
+  },
+  "keywords": [
+    "vpn",
+    "benchmark",
+    "anytls",
+    "hysteria2",
+    "trojan",
+    "latency",
+    "jitter",
+    "cloudflare-worker",
+    "network-diagnostics"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "freeguard-protocol-benchmark": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/check.mjs",
+    "./worker": "./worker/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "worker/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
